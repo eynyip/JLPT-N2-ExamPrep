@@ -620,4 +620,89 @@ const GRAMMAR = [
   //  Next id to use: 57
   //  Next unit label: Unit 4-2
   // ════════════════════════════════════════════
+  { id:57, unit:'Unit 4-2', pattern:'〜得る', english:'Can / Possible to do',
+    meaning:'It means that something is possible to do, or that there is a possibility for something to happen. Focuses on objective possibility rather than general ability.',
+    structure:'[動詞ます形(ますを取る)] ＋ 得る(える／うる)',
+    examples:[
+      { jp:'科学が進歩すれば、このようなことも起こり得る。', en:'If science advances, such a thing could possibly happen.' },
+      { jp:'彼が犯人だということは、絶対にあり得ない。', en:'It is absolutely impossible that he is the culprit.' }
+    ],
+    note:'⚠️ Affirmative reads as「える」or「うる」— both correct. Negative (〜得ない) must always be read as「えない」— never「うない」. Different from 〜ことができる which covers general ability and permission.',
+    compareTo:'〜ことができる (general ability or permission); 得る focuses on objective possibility of something occurring'
+  },
+  { id:58, unit:'Unit 4-2', pattern:'〜に基づいて', english:'Based on',
+    meaning:'Doing something based on or using facts, data, criteria, or laws as a foundation.',
+    structure:'[名詞] ＋ に基づいて (にもとづいて)',
+    examples:[
+      { jp:'最新のデータに基づいて、来期の計画を立てます。', en:'We will make the plan for the next term based on the latest data.' },
+      { jp:'この映画は、実際の事件に基づいて作られました。', en:'This movie was made based on a real event.' }
+    ],
+    note:'Often followed by action verbs expressing investigation, planning, judgment, or development (調査、計画、判断、開発). More formal and public-facing than casual reason expressions.',
+    compareTo:'〜をもとに (similar meaning but more casual); に基づいて is more formal, often used in official/business contexts'
+  },
+  { id:59, unit:'Unit 4-2', pattern:'〜だけに', english:'Precisely because / Exactly because',
+    meaning:'Has two meanings: ① since ~, it is only natural that things turn out that way; ② since ~, I feel even more strongly (~). Emphasizes that the reason makes the result or feeling especially fitting or intensified.',
+    structure:'[普通形(な形容詞な／名詞 ＋ だけに)]',
+    examples:[
+      { jp:'彼は一流のシェフだけに、作る料理がどれも素晴らしい。', en:'Precisely because he is a first-class chef, all the dishes he makes are wonderful.' },
+      { jp:'一生懸命に準備しただけに、不合格だった時は本当に悔しかった。', en:'Precisely because I prepared so hard, I was truly frustrated when I failed.' }
+    ],
+    note:'Often used in contexts where high expectations make a disappointing result feel even worse, or where status/effort makes a good result feel even more natural. Different from plain 〜から which just states a reason.',
+    compareTo:'〜から (simple reason/cause); だけに adds the nuance that the result is especially fitting OR especially felt because of the reason'
+  },
+  { id:60, unit:'Unit 4-2', pattern:'〜とか', english:'I heard that / Rumor has it / Such things as',
+    meaning:'Has two uses: ① conveying uncertain or secondhand information ("I heard that...", vague rumor); ② giving examples loosely and casually.',
+    structure:'[普通形] ＋ とか',
+    examples:[
+      { jp:'来月、また電気代が上がるとか。本当に困りますね。', en:'I heard that electricity bills will rise again next month. It\'s really tough.' },
+      { jp:'好きな果物は…。りんごとか、みかんとか。', en:'My favorite fruits are... apples and tangerines, for example.' }
+    ],
+    note:'At end of sentence can take the form「〜とかいうことだ」or「〜とか」alone. Conveys vagueness — less certain than 〜そうだ (伝聞) which implies more reliable hearsay.',
+    compareTo:'〜そうだ (hearsay — more reliable/certain); とか is vaguer, implying "I only sort of heard this" or loose example-giving'
+  },
+  { id:61, unit:'Unit 4-2', pattern:'〜ことだし', english:'Since / As a reason (light, leading to suggestion)',
+    meaning:'States a reason lightly among others as a basis for a suggestion or decision. "Since... (among other reasons), let\'s do this."',
+    structure:'[普通形(な形容詞な／名詞 ＋ ことだし)]',
+    examples:[
+      { jp:'雨も降ってきたことだし、今日のバーベキューは終わりにしましょう。', en:'Since it has started raining, let\'s wrap up today\'s barbecue.' },
+      { jp:'時間も遅いことだし、そろそろ失礼します。', en:'Since it is getting late, I should be leaving now.' }
+    ],
+    note:'The following clause expresses the speaker\'s intention, suggestion, or encouragement (〜しよう、〜してください etc.). Softer and more indirect than 〜から or 〜ので.',
+    compareTo:'〜から／〜ので (direct reason); ことだし adds a softer nuance — "this is one of several reasons" — less assertive'
+  },
+  { id:62, unit:'Unit 4-2', pattern:'〜につき', english:'Due to / Because of / Per',
+    meaning:'A formal expression used in notices meaning "due to / because of." Also used to mean "per" (one per person, etc.).',
+    structure:'[名詞] ＋ につき',
+    examples:[
+      { jp:'【案内】ただいま清掃中につき、足元にご注意ください。', en:'[Notice] Due to cleaning currently in progress, please watch your step.' },
+      { jp:'【お店の張り紙】本日、改装工事につき臨時休業いたします。', en:'Closed today due to renovation work.' }
+    ],
+    note:'Commonly attached to nouns like 工事、雨天、清掃、都合 etc. Seen on notice boards, signage, and formal written announcements. Much more formal than 〜のために.',
+    compareTo:'〜のために (casual reason, daily to business use); につき is formal written-only — notice boards and official announcements'
+  },
+  { id:63, unit:'Unit 4-2', pattern:'〜には及ばない', english:'No need to do / Not necessary',
+    meaning:'Means "there is no need to go to the trouble of doing something" or "it is not necessary." A polite, considerate expression.',
+    structure:'[動詞辞書形 ／ 名詞] ＋ には及ばない (にはおよばない)',
+    examples:[
+      { jp:'簡単な手術ですから、心配するには及びません。', en:'It is a simple surgery, so there is no need to worry.' },
+      { jp:'これくらいのことで、わざわざお礼を言うには及びません。', en:'For something like this, there is no need to go to the trouble of thanking me.' }
+    ],
+    note:'Often used with verbs like 心配する and お礼を言う. The set phrase「それには及びません」("that won\'t be necessary") is very common in business Japanese.',
+    compareTo:'〜する必要はない (direct/plain "no need"); には及ばない is more polite and considerate — implies "please don\'t trouble yourself"'
+  },
+  { id:64, unit:'Unit 4-2', pattern:'〜きれる／〜きれない', english:'Completely finish / Unable to finish completely',
+    meaning:'〜きれる means to be able to do something completely to the very end. 〜きれない (negative) means there is too much to be able to do it all or right to the end.',
+    structure:'[動詞ます形(ますを取る)] ＋ きれる／きれない',
+    examples:[
+      { jp:'この特大ラーメンは量が多いけど、とてもおいしいから最後まで食べきれる。', en:'This extra-large ramen has a huge portion, but it\'s so delicious that I can eat it all.' },
+      { jp:'宝くじで10億円も当たったら、一生かかっても使いきれないだろう。', en:'If I won 1 billion yen in the lottery, I probably couldn\'t spend it all even if it took a lifetime.' }
+    ],
+    note:'Commonly paired with 食べる、使う、売る etc. (食べきる、使いきる、売りきる). 〜きれない emphasizes that the quantity or scope exceeds one\'s capacity — 100% completion is impossible.',
+    compareTo:'〜終わる (action simply finishes); きれる emphasizes 100% complete with nothing left — quantity/capacity is the focus'
+  },
+      // ════════════════════════════════════════════
+  //  ADD NEW UNITS BELOW THIS LINE
+  //  Next id to use: 65
+  //  Next unit label: Unit 5-1
+  // ════════════════════════════════════════════
 ];
