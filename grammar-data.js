@@ -2,7 +2,7 @@
 //  N2 GRAMMAR DATA
 //  To add a new unit: copy a block below, increment the id,
 //  set unit:'Unit X-X', and fill in all fields.
-//  Last id used: 40
+//  Last id used: 94
 // ============================================================
 
 const GRAMMAR = [
@@ -700,9 +700,616 @@ const GRAMMAR = [
     note:'Commonly paired with 食べる、使う、売る etc. (食べきる、使いきる、売りきる). 〜きれない emphasizes that the quantity or scope exceeds one\'s capacity — 100% completion is impossible.',
     compareTo:'〜終わる (action simply finishes); きれる emphasizes 100% complete with nothing left — quantity/capacity is the focus'
   },
-      // ════════════════════════════════════════════
+
+  // 会話 1 · 印象と推測
+  {
+    "id": 65,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜といった",
+    "english": "Such as",
+    "structure": "AとかB＋といった＋N",
+    "meaning": "Group examples under a category. The noun after といった tells us what the examples have in common.",
+    "examples": [
+      {
+        "jp": "メールとか電話といった連絡手段がある。",
+        "en": "There are ways to get in touch such as email and phone calls."
+      },
+      {
+        "jp": "声の大きさや話す速さといった点に気をつけよう。",
+        "en": "Pay attention to things like volume and speaking speed."
+      }
+    ],
+    "note": "Try naming two apps, then add といった and a category.",
+    "compareTo": "とか can end a casual list. といった introduces a noun."
+  },
+  {
+    "id": 66,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜しかない",
+    "english": "Have no choice but to",
+    "structure": "V辞書形＋しかない",
+    "meaning": "Present one action as the only option left after considering the alternatives.",
+    "examples": [
+      {
+        "jp": "終電を逃したので、歩いて帰るしかない。",
+        "en": "I missed the last train, so I have to walk home."
+      },
+      {
+        "jp": "返信が来るまで待つしかない。",
+        "en": "All we can do is wait for a reply."
+      }
+    ],
+    "note": "Keep the verb affirmative. The negative is already in ない.",
+    "compareTo": "待つだけ describes simply waiting. 待つしかない rules out other options."
+  },
+  {
+    "id": 67,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜のだろう",
+    "english": "I wonder / presumably",
+    "structure": "普通形＋のだろう（N・ナ形＋なのだろう）",
+    "meaning": "Infer an explanation or wonder privately about something you cannot see.",
+    "examples": [
+      {
+        "jp": "返事がない。きっと忙しいのだろう。",
+        "en": "There is no reply. They must be busy."
+      },
+      {
+        "jp": "相手はどんな人なのだろう。",
+        "en": "I wonder what the other person is like."
+      }
+    ],
+    "note": "Say the second example aloud with なんだろう in place of なのだろう.",
+    "compareTo": "のではないか invites the listener to consider your theory."
+  },
+  {
+    "id": 68,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜のではないか",
+    "english": "Could it be that…?",
+    "structure": "普通形＋のではないか（N・ナ形＋なのではないか）",
+    "meaning": "Offer an interpretation while leaving room for disagreement.",
+    "examples": [
+      {
+        "jp": "この表現は少し冷たいのではないか。",
+        "en": "Might this wording sound a little cold?"
+      },
+      {
+        "jp": "説明が足りなかったのではないかと思います。",
+        "en": "I suspect the explanation was insufficient."
+      }
+    ],
+    "note": "In conversation try んじゃないか. Use ではないでしょうか for a polite suggestion.",
+    "compareTo": "のだろう often sounds like thinking aloud."
+  },
+  {
+    "id": 69,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜ことも少なくない",
+    "english": "It is fairly common to",
+    "structure": "V辞書形＋ことも少なくない",
+    "meaning": "Describe a recurring situation without claiming it always happens.",
+    "examples": [
+      {
+        "jp": "肩書きで人を判断することも少なくない。",
+        "en": "People quite often judge others by their titles."
+      },
+      {
+        "jp": "短いメールが誤解を招くことも少なくない。",
+        "en": "Short emails often cause misunderstandings."
+      }
+    ],
+    "note": "Read the two negatives together. 少なくない means the number is appreciable.",
+    "compareTo": "こともある only says it happens sometimes."
+  },
+  {
+    "id": 70,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜とする",
+    "english": "Attempt to / be about to",
+    "structure": "V意向形＋とする",
+    "meaning": "Focus on the moment someone makes an effort or is about to act.",
+    "examples": [
+      {
+        "jp": "名前を覚えようとする姿勢が大切だ。",
+        "en": "Making an effort to remember names matters."
+      },
+      {
+        "jp": "名刺を渡そうとすると、電話が鳴った。",
+        "en": "Just as I was about to hand over my card, the phone rang."
+      }
+    ],
+    "note": "Form the volitional first. 渡す becomes 渡そう and 覚える becomes 覚えよう.",
+    "compareTo": "てみる means actually trying something to see the result."
+  },
+  {
+    "id": 71,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜かと思うような",
+    "english": "So striking it seems like",
+    "structure": "まるで＋普通形＋かと思うような＋N",
+    "meaning": "Describe a quality so vivid that it suggests an imagined scene.",
+    "examples": [
+      {
+        "jp": "まるで昔からの友人かと思うような話し方だった。",
+        "en": "They spoke as if we had been friends for years."
+      },
+      {
+        "jp": "まるで絵の中にいるかと思うような景色だった。",
+        "en": "The view made me feel as though I were inside a painting."
+      }
+    ],
+    "note": "Finish with a noun naming what created the impression.",
+    "compareTo": "ような makes a comparison directly. かと思う adds the observer’s reaction."
+  },
+  {
+    "id": 72,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜それだけで",
+    "english": "That alone is enough",
+    "structure": "事実・行動。＋それだけで＋結果",
+    "meaning": "Point back to a single detail that produces a result.",
+    "examples": [
+      {
+        "jp": "名前を覚えてくれた。それだけでうれしかった。",
+        "en": "They remembered my name. That alone made me happy."
+      },
+      {
+        "jp": "一言お礼を言う。それだけで印象が変わる。",
+        "en": "Say a word of thanks. That alone changes the impression you make."
+      }
+    ],
+    "note": "Practice in pairs. Give one small action and have a partner supply the result.",
+    "compareTo": "それだけだ ends the statement with “that is all”."
+  },
+  {
+    "id": 73,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜でもあれば",
+    "english": "If there were even something like",
+    "structure": "N＋でもあれば",
+    "meaning": "Suggest one possible thing that would help, often a modest one.",
+    "examples": [
+      {
+        "jp": "写真でもあれば、顔を思い出せるのに。",
+        "en": "If only I had a photo or something, I could recall the face."
+      },
+      {
+        "jp": "地図でもあれば、道を説明しやすい。",
+        "en": "A map or something similar would make directions easier to explain."
+      }
+    ],
+    "note": "のに at the end suggests the helpful thing is missing.",
+    "compareTo": "があれば names a condition directly. でも leaves alternatives open."
+  },
+  {
+    "id": 74,
+    "unit": "会話 1 · 印象と推測",
+    "pattern": "〜とはいえ",
+    "english": "Granted that … even so",
+    "structure": "普通形・N＋とはいえ",
+    "meaning": "Acknowledge a fact before limiting the conclusion someone might draw from it.",
+    "examples": [
+      {
+        "jp": "初対面とはいえ、そんなに緊張しなくてもいい。",
+        "en": "Granted it is your first meeting, you need not be so nervous."
+      },
+      {
+        "jp": "便利になったとはいえ、まだ手間がかかる。",
+        "en": "Even though it has become more convenient, it still takes effort."
+      }
+    ],
+    "note": "Try accepting a positive review first, then mention one drawback.",
+    "compareTo": "とはいうものの is a longer concession that often introduces a reservation."
+  },
+
+  // 会話 2 · 配慮と責任
+  {
+    "id": 75,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜うちに",
+    "english": "While … / before things change",
+    "structure": "V辞書形・Vている・Vない・イ形・ナ形な・Nの＋うちに",
+    "meaning": "An ongoing state gives time for a gradual change or a chance to act.",
+    "examples": [
+      {
+        "jp": "何度も話すうちに、緊張がほぐれた。",
+        "en": "As we talked more and more, I relaxed."
+      },
+      {
+        "jp": "忘れないうちに、名前をメモしておこう。",
+        "en": "I’ll jot down the name before I forget."
+      }
+    ],
+    "note": "Ask whether the outcome happened naturally or someone seized an opportunity. Both readings are possible.",
+    "compareTo": "間ずっと stresses the entire duration."
+  },
+  {
+    "id": 76,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜なさい",
+    "english": "Do this (authoritative instruction)",
+    "structure": "Vます形の語幹＋なさい",
+    "meaning": "Give a firm instruction from a position of authority.",
+    "examples": [
+      {
+        "jp": "先生は「よく聞きなさい」と言った。",
+        "en": "The teacher said, “Listen carefully.”"
+      },
+      {
+        "jp": "帰ったら手を洗いなさい。",
+        "en": "Wash your hands when you get home."
+      }
+    ],
+    "note": "With a colleague, soften 聞きなさい to 聞いていただけますか.",
+    "compareTo": "てください is a request. なさい assumes the right to instruct."
+  },
+  {
+    "id": 77,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜ばかり",
+    "english": "Nothing but / keep doing",
+    "structure": "N＋ばかり・Vて＋ばかりいる",
+    "meaning": "Highlight a repeated action or a one-sided selection, often with frustration.",
+    "examples": [
+      {
+        "jp": "注意書きばかりで、読む気がしない。",
+        "en": "It is all warnings, so I have no desire to read it."
+      },
+      {
+        "jp": "弟は文句を言ってばかりいる。",
+        "en": "My brother keeps complaining."
+      }
+    ],
+    "note": "Listen for the speaker’s attitude. Is the repetition welcome?",
+    "compareTo": "Vたばかり describes something that just happened."
+  },
+  {
+    "id": 78,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜たつもり",
+    "english": "Thought I had done",
+    "structure": "Vた形＋つもり",
+    "meaning": "Describe your belief about a completed action, often when reality differs.",
+    "examples": [
+      {
+        "jp": "伝えたつもりだったが、相手は知らなかった。",
+        "en": "I thought I had passed it on, but the other person knew nothing about it."
+      },
+      {
+        "jp": "丁寧に書いたつもりでも、冷たく聞こえることがある。",
+        "en": "Even when I think I wrote politely, it can sound cold."
+      }
+    ],
+    "note": "Tell a story about a message you thought you sent. End with what actually happened.",
+    "compareTo": "伝えるつもり is a future intention. 伝えたつもり looks back."
+  },
+  {
+    "id": 79,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜のではないだろうか",
+    "english": "Might we consider that…?",
+    "structure": "普通形＋のではないだろうか（N・ナ形＋なのではないだろうか）",
+    "meaning": "Frame an opinion as a question for the reader, especially in essays.",
+    "examples": [
+      {
+        "jp": "言い方にも問題があるのではないだろうか。",
+        "en": "Might the wording also be part of the problem?"
+      },
+      {
+        "jp": "必要なのは思いやりなのではないだろうか。",
+        "en": "Could consideration for others be what we need?"
+      }
+    ],
+    "note": "Rewrite a blunt conclusion as a question. Keep the claim itself clear.",
+    "compareTo": "のではないか is shorter. Adding だろうか makes the conclusion more tentative."
+  },
+  {
+    "id": 80,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜めったに",
+    "english": "Rarely / hardly ever",
+    "structure": "めったに＋Vない",
+    "meaning": "Describe a very low frequency with a negative verb.",
+    "examples": [
+      {
+        "jp": "知らない番号の電話にはめったに出ない。",
+        "en": "I rarely answer calls from unknown numbers."
+      },
+      {
+        "jp": "この住所はめったに使いません。",
+        "en": "I hardly ever use this address."
+      }
+    ],
+    "note": "When you hear めったに, predict the negative ending before it arrives.",
+    "compareTo": "全く〜ない rules out every occurrence."
+  },
+  {
+    "id": 81,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜として",
+    "english": "In the role of",
+    "structure": "N＋として",
+    "meaning": "Identify the role or capacity in which someone acts.",
+    "examples": [
+      {
+        "jp": "管理者として情報を守る責任がある。",
+        "en": "As an administrator, I have a duty to protect information."
+      },
+      {
+        "jp": "友人として意見を言いたい。",
+        "en": "I want to offer my view as a friend."
+      }
+    ],
+    "note": "Give two opinions on the same issue, first as a friend and then as a manager.",
+    "compareTo": "に対して identifies the target of an action."
+  },
+  {
+    "id": 82,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜に対して",
+    "english": "Toward / in contrast to",
+    "structure": "N＋に対して・普通形＋のに対して",
+    "meaning": "Mark the recipient of an attitude or set two facts side by side.",
+    "examples": [
+      {
+        "jp": "他人に対しても礼儀を守ろう。",
+        "en": "Let’s be courteous to strangers too."
+      },
+      {
+        "jp": "兄が慎重なのに対して、弟は大胆だ。",
+        "en": "While the older brother is cautious, the younger one is bold."
+      }
+    ],
+    "note": "Look for two parallel descriptions to spot the contrast reading.",
+    "compareTo": "について introduces a topic, as in 個人情報について話す."
+  },
+  {
+    "id": 83,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜はずだ",
+    "english": "Expected to be true",
+    "structure": "普通形・ナ形な・Nの＋はずだ",
+    "meaning": "State an expectation based on evidence or a known arrangement.",
+    "examples": [
+      {
+        "jp": "昨日送ったから、もう届いているはずだ。",
+        "en": "I sent it yesterday, so it should have arrived by now."
+      },
+      {
+        "jp": "担当者なら、方法を知っているはずだ。",
+        "en": "The person in charge should know how."
+      }
+    ],
+    "note": "Give the evidence first. What makes you expect that result?",
+    "compareTo": "べきだ expresses a judgment about what someone ought to do."
+  },
+  {
+    "id": 84,
+    "unit": "会話 2 · 配慮と責任",
+    "pattern": "〜どちらにしても",
+    "english": "Either way",
+    "structure": "AかBか。どちらにしても＋結論",
+    "meaning": "Show that the same conclusion holds for either of two possibilities.",
+    "examples": [
+      {
+        "jp": "電話かメールか。どちらにしても本人に確認しよう。",
+        "en": "Phone or email? Either way, let’s check with the person directly."
+      },
+      {
+        "jp": "行くか休むか迷っている。どちらにしても今夜連絡する。",
+        "en": "I’m deciding whether to go or take the day off. Either way, I’ll get in touch tonight."
+      }
+    ],
+    "note": "Have a partner offer two choices. Reply with something you will do in both cases.",
+    "compareTo": "ところで changes the topic. どちらにしても ties your conclusion to the choices just raised."
+  },
+
+  // 会話 3 · 日常と依頼
+  {
+    "id": 85,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜ほどだ",
+    "english": "To such an extent that",
+    "structure": "普通形＋ほどだ",
+    "meaning": "Use an image or consequence to convey the degree of something.",
+    "examples": [
+      {
+        "jp": "会場は静かで、時計の音が聞こえるほどだ。",
+        "en": "The hall is so quiet you can hear the clock."
+      },
+      {
+        "jp": "忙しくて、昼ご飯を食べる時間もないほどだ。",
+        "en": "I am so busy I barely have time for lunch."
+      }
+    ],
+    "note": "Describe a crowded train without saying 混んでいる. What could you barely do?",
+    "compareTo": "Nほど〜はない ranks one thing above all others."
+  },
+  {
+    "id": 86,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜つい",
+    "english": "Without meaning to",
+    "structure": "つい＋Vてしまう",
+    "meaning": "Describe an unplanned reaction or a lapse in self-control.",
+    "examples": [
+      {
+        "jp": "いい香りがして、つい店に入ってしまった。",
+        "en": "It smelled so good that I went inside without thinking."
+      },
+      {
+        "jp": "食事中もつい画面を見てしまう。",
+        "en": "Even during meals I catch myself looking at the screen."
+      }
+    ],
+    "note": "Describe a habit you want to change. Add the trigger first.",
+    "compareTo": "ついさっき means just a moment ago."
+  },
+  {
+    "id": 87,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜と思われている",
+    "english": "It is widely believed that",
+    "structure": "普通形＋と思われている",
+    "meaning": "Report a shared perception without necessarily endorsing it.",
+    "examples": [
+      {
+        "jp": "この花は育てやすいと思われている。",
+        "en": "This flower is generally thought to be easy to grow."
+      },
+      {
+        "jp": "彼は無口だと思われている。",
+        "en": "People generally think he is quiet."
+      }
+    ],
+    "note": "Keep だ after a noun or a na-adjective. Then explain whether you agree.",
+    "compareTo": "と思っている identifies a belief held by a particular person."
+  },
+  {
+    "id": 88,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜てきた",
+    "english": "Has developed up to now",
+    "structure": "Vて形＋きた",
+    "meaning": "Look back at a process leading up to the present.",
+    "examples": [
+      {
+        "jp": "子どもの頃から花を育ててきた。",
+        "en": "I have grown flowers since childhood."
+      },
+      {
+        "jp": "最近、花の名前が少しずつ分かってきた。",
+        "en": "Lately I have gradually started to recognize flower names."
+      }
+    ],
+    "note": "Use a starting point for a long habit or 少しずつ for a gradual change.",
+    "compareTo": "ていく looks ahead from a reference point."
+  },
+  {
+    "id": 89,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜なくなった",
+    "english": "No longer do",
+    "structure": "Vない形のない→なくなった",
+    "meaning": "Describe a change from a previous habit or ability.",
+    "examples": [
+      {
+        "jp": "引っ越してから、あまり歩かなくなった。",
+        "en": "Since moving I hardly walk anymore."
+      },
+      {
+        "jp": "忙しくなって、庭の手入れができなくなった。",
+        "en": "I got busy and could no longer tend the garden."
+      }
+    ],
+    "note": "Compare 歩かなくなった with 歩けなくなった. Only the latter explicitly says you lost the ability.",
+    "compareTo": "ない states the current situation without describing a change."
+  },
+  {
+    "id": 90,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜ながら",
+    "english": "While doing another action",
+    "structure": "Vます形の語幹＋ながら＋V",
+    "meaning": "One person performs two actions at once. The final verb gives the main action.",
+    "examples": [
+      {
+        "jp": "花を見ながら公園を歩いた。",
+        "en": "I walked through the park looking at flowers."
+      },
+      {
+        "jp": "画面を見ながらご飯を食べている。",
+        "en": "I’m eating while looking at a screen."
+      }
+    ],
+    "note": "Swap the two actions and explain how the focus changes.",
+    "compareTo": "うちに can introduce a change that happens on its own."
+  },
+  {
+    "id": 91,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜てよかった",
+    "english": "I’m glad I did",
+    "structure": "Vて形＋よかった",
+    "meaning": "Look back on an action with relief or satisfaction.",
+    "examples": [
+      {
+        "jp": "花の名前を聞いてよかった。",
+        "en": "I’m glad I asked the name of the flower."
+      },
+      {
+        "jp": "早めに相談してよかった。",
+        "en": "I’m glad I asked for advice early."
+      }
+    ],
+    "note": "Give the reason for your relief in the following sentence.",
+    "compareTo": "ばよかった often expresses regret about an action you did not take."
+  },
+  {
+    "id": 92,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜てほしい",
+    "english": "Want someone to do something",
+    "structure": "人に＋Vて形＋ほしい",
+    "meaning": "State a wish about another person’s behavior.",
+    "examples": [
+      {
+        "jp": "夜は静かにしてほしい。",
+        "en": "I want you to keep it down at night."
+      },
+      {
+        "jp": "友達を呼ぶ前に知らせてほしい。",
+        "en": "I’d like you to let me know before inviting friends over."
+      }
+    ],
+    "note": "A direct wish can sound demanding. Try turning it into a question with てもらえないかな.",
+    "compareTo": "たい normally describes what the speaker wants to do personally."
+  },
+  {
+    "id": 93,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜てもらえないかな",
+    "english": "Could you possibly…?",
+    "structure": "Vて形＋もらえないかな",
+    "meaning": "Make an informal request by wondering aloud whether someone could help.",
+    "examples": [
+      {
+        "jp": "音を少し下げてもらえないかな。",
+        "en": "Could you turn the volume down a little?"
+      },
+      {
+        "jp": "ここに名前を書いてもらえないかな。",
+        "en": "Could you write your name here?"
+      }
+    ],
+    "note": "Use this with someone familiar. With a stranger try いただけませんか after the verb’s て form.",
+    "compareTo": "てほしい states the desired action directly."
+  },
+  {
+    "id": 94,
+    "unit": "会話 3 · 日常と依頼",
+    "pattern": "〜ように気をつける",
+    "english": "Take care to / make sure not to",
+    "structure": "V辞書形・Vない形＋ように気をつける",
+    "meaning": "Respond to feedback by naming a specific precaution.",
+    "examples": [
+      {
+        "jp": "夜は音を立てないように気をつける。",
+        "en": "I’ll take care not to make noise at night."
+      },
+      {
+        "jp": "次からは窓を閉めるように気をつける。",
+        "en": "I’ll make sure to close the window next time."
+      }
+    ],
+    "note": "Role-play a roommate’s complaint. Acknowledge it and promise one concrete change.",
+    "compareTo": "ようにしている describes an ongoing effort or routine."
+  },
+
+  // ════════════════════════════════════════════
   //  ADD NEW UNITS BELOW THIS LINE
-  //  Next id to use: 65
+  //  Next id to use: 95
   //  Next unit label: Unit 5-1
   // ════════════════════════════════════════════
 ];
